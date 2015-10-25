@@ -2,7 +2,9 @@ This is a wiki for our semestral project for course "Distributed system design" 
 
 Contributors:
 Šimon Hrabec
+
 Marko Leppälahti
+
 Yewon Kim
 
 
