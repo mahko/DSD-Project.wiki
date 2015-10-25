@@ -1,11 +1,8 @@
 This is a wiki for our semestral project for course "Distributed system design" (AJOU University, fall 2015).
 
 Contributors:
-
 Šimon Hrabec
-
 Marko Leppälahti
-
 Yewon Kim
 
 
